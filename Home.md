@@ -7,5 +7,8 @@ Are you sure?
 ### Yes.
 Okay.
 ### Why Even Try?
-That's simple. If you want to do anything, anything at all, it can be done. It might be hard, it might even seem impossible, but one thing is for sure - the one most predominant fact of defeat is: You most definitely will never be able to succeed in the things you do not put any effort in. You might be able to give the appearance of success, but success by definition means effort had to begin with. It cannot exist, without a sacrifice of time, a show of will, and the courage to make a fool of one's self. Indeed, all things cool once looked like that of the fool.
+That's simple. If you want to do anything, anything at all, it can be done. It might be hard, it might even seem impossible, but one thing is for sure - the one most predominant fact of defeat is: 
+_**You most definitely will never be able to succeed in the things you do not put any effort in. You might be able to give the appearance of success, but success by definition means effort had to begin with. **_
+It cannot exist, without a sacrifice of time, a show of will, and the courage to make a fool of one's self. Indeed, all things cool once looked like that of the fool.
+
 ![](https://media.giphy.com/media/IK8JN4k770xc4/giphy.gif)
